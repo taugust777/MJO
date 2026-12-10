@@ -36,3 +36,9 @@ $$
 
 in which the selected events are averaged together.  Finally, Pearson correlation statistics can be utilized by isolating individual
 events, which allows the relationships between moisture and convection in the three longitude bands of interest to be discerned.
+
+## OLR Anomalies
+
+Upon using the established classification criteria, 28 MJO events are identified from 1979-2022.  Below is the plot for the OLR anomaly:
+
+
