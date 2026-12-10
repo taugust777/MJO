@@ -77,7 +77,7 @@ $$
 
 Results are shown below:
 
-![Moisture-Convection Lag Correlations](/Figures/Moisture-Convection_Lag_Correlations.png)
+![Moisture-Convection Lag Correlations](/Figures/Moisture-Convection_Lag_Correlation.png)
 
 For more details, see the file: "The Role of Moisture Preconditioning in the Eastward Propagation of the MJO"
 
