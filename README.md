@@ -57,7 +57,7 @@ Here, positive PWC anomalies correspond to enhanced moisture content, while nega
 
 ## Correlations
 
-The Hovmoller plots offer limited analysis in examining the moisture preconditioning hypothesis; however, they did demonstrate that there is a relationship present between moisture and convection among all 28 events.  To examine whether or not individual MJO episodes exhibit this same uniform moisture–convection relationship, lead–lag correlations can be computed separately for each classified event across the three longitudinal bands. To elucidate this analysis, Pearson Correlation Statistics1 are employed. The Pearson Correlation coefficient, r, measures the linear correlation between two sets of data. To employ this statistical approach to the analysis, a convection index 
+The Hovmoller plots offer limited analysis in examining the moisture preconditioning hypothesis; however, they did demonstrate that there is a relationship present between moisture and convection among all 28 events.  To examine whether or not individual MJO episodes exhibit this same uniform moisture–convection relationship, lead–lag correlations can be computed separately for each classified event across the three longitudinal bands. To elucidate this analysis, Pearson Correlation Statistics are employed. The Pearson Correlation coefficient, r, measures the linear correlation between two sets of data. To employ this statistical approach to the analysis, a convection index 
 
 $$
 C^{\prime}(t)
